@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "221617177447",
+    "project_id": "critics-math",
+    "storage_bucket": "critics-math.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221617177447:android:14994d1b03e5e1f34725c2",
+        "android_client_info": {
+          "package_name": "com.criticsmath.critics_math"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "221617177447-tp6rm03k8ujsscg4vicfoo06as8rr1bh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.criticsmath.critics_math",
+            "certificate_hash": "a717b81bd466fa4a532e6f8b91a7780a7fb365f6"
+          }
+        },
+        {
+          "client_id": "221617177447-nvljapvfvqpb9pi6auekuis0e16d5ap7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3NdJG-CSvZuE0sVc5jN7cIxHWVGdd5VY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "221617177447-nvljapvfvqpb9pi6auekuis0e16d5ap7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
